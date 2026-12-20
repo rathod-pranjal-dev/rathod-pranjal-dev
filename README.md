@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Pranjal Rathod</h1>
+<h3 align="center">Aspiring AI & Full-Stack Developer | BCA Honours Student</h3>
 
-<!--
-**rathod-pranjal-dev/rathod-pranjal-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 Currently learning *AI, Full-Stack Web Development & Data Structures*
+- 💻 Experienced with *C, C++, Python, Java, JavaScript, HTML, CSS & SQL*
+- 🎯 Goal: Building scalable full-stack & AI-powered applications
+- 📫 Reach out to me on GitHub: [@rathod-pranjal-dev](https://github.com)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</p>
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://vercel.app" alt="Pranjal's GitHub Stats" height="165" />
+  <img src="https://demolab.com" alt="Pranjal's GitHub Streak" height="165" />
+</p>
